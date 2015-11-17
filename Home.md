@@ -10,6 +10,9 @@ Time tracking for Jobs (using Toggl API)
 Automatic Invoicing
 - A feature that creates pdf invoices automatically for clients and jobs.  
 
+Data Visualization
+- Use D3 to visualize income streams and time spent on different jobs/clients. 
+
 ## Readme
 https://github.com/emerald-mopeds/emerald-mopeds/blob/master/README.md
 
